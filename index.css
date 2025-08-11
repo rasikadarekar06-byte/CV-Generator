@@ -1,0 +1,101 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.background-image {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: url('https://clipground.com/images/clipart-for-resume-1.jpg');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.4; /* transparency of image only */
+  z-index: -1; /* behind content */
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.editor form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.editor label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #222;
+}
+
+/* Inputs and textareas full width and padding */
+.editor input[type='text'],
+.editor input[type='email'],
+.editor input[type='tel'],
+.editor input[type='file'],
+.editor textarea {
+  margin-top: 6px;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+  resize: vertical;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease;
+}
+
+.editor input[type='text']:focus,
+.editor input[type='email']:focus,
+.editor input[type='tel']:focus,
+.editor textarea:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+/* Photo preview styling */
+.editor .photo-preview {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Checkbox label styling - inline */
+.editor label.checkbox-label {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+/* Submit button styling */
+.editor button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 10px;
+  width: 200px;
+  align-self: flex-start;
+}
+
+.editor button:hover {
+  background-color: #2980b9;
+}
